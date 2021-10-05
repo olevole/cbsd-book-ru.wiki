@@ -1,1 +1,1 @@
-Welcome to the cbsd-book-ru wiki!
+Ресурс посвящен серии подкастов по проекту CBSD
